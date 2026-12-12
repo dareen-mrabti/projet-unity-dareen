@@ -1,0 +1,25 @@
+
+newmtl CanvasMat
+Ka 0.15 0.15 0.15
+Kd 1.0000 1.0000 1.0000
+Ks 0.1000 0.1000 0.1000
+Ns 20.0
+d 1.0
+illum 2
+map_Kd TheScream_Canvas.png
+
+newmtl GoldMat
+Ka 0.15 0.15 0.15
+Kd 0.8800 0.7000 0.3000
+Ks 0.8000 0.7200 0.4000
+Ns 90.0
+d 1.0
+illum 2
+
+newmtl WoodMat
+Ka 0.15 0.15 0.15
+Kd 0.2000 0.1200 0.0700
+Ks 0.2500 0.1800 0.1200
+Ns 35.0
+d 1.0
+illum 2

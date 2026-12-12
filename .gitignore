@@ -1,0 +1,39 @@
+# Unity generated folders (inside AR_art_gallery or any subfolder)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+.utmp/
+.vs/
+.vscode/
+.idea/
+
+# Unity generated project/solution files
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Burst debug info
+*BurstDebugInformation_DoNotShip/
+
+# Secrets / License keys
+VUFORIA_LICENSE_KEY.txt
+
+# OS
+.DS_Store
+Thumbs.db
